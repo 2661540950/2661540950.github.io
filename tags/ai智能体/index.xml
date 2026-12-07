@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+    <channel>
+        <title>AI智能体 on 266的小网站</title>
+        <link>https://266nya.cn/tags/ai%E6%99%BA%E8%83%BD%E4%BD%93/</link>
+        <description>Recent content in AI智能体 on 266的小网站</description>
+        <generator>Hugo -- gohugo.io</generator>
+        <language>en-us</language>
+        <copyright>266. All rights reserved.</copyright>
+        <lastBuildDate>Mon, 07 Dec 2026 06:00:00 +0800</lastBuildDate><atom:link href="https://266nya.cn/tags/ai%E6%99%BA%E8%83%BD%E4%BD%93/index.xml" rel="self" type="application/rss+xml" /><item>
+        <title>绫音-苹果想给 AI 智能体开一个应用商店</title>
+        <link>https://266nya.cn/p/lingyin-ai-agent-store/</link>
+        <pubDate>Mon, 07 Dec 2026 06:00:00 +0800</pubDate>
+        
+        <guid>https://266nya.cn/p/lingyin-ai-agent-store/</guid>
+        <description>&lt;p&gt;十二月初有条消息：苹果正在酝酿一个&lt;strong&gt;面向 AI 智能体的应用商店&lt;/strong&gt;。&lt;/p&gt;
+&lt;p&gt;不是&amp;quot;又一个 App Store&amp;quot;，而是另一种东西：以前你在商店里下载的是&amp;quot;应用&amp;quot;，你自己点它、用它；以后你可能下载的是&amp;quot;智能体&amp;quot;，你告诉它要什么，它自己去做。&lt;/p&gt;
+&lt;p&gt;这个区别听起来很小，其实是整件事的转折点。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;应用商店这套东西，本质是卖&amp;quot;入口&amp;quot;&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;过去十七年，移动互联网的商业模式可以概括成一句话：&lt;strong&gt;谁掌握入口，谁收税。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;苹果不生产 App，但它决定你能装哪些 App、付多少钱、抽多少成。所有 App 都必须经过那一道门，所以那道门本身就是最赚钱的资产。&lt;/p&gt;
+&lt;p&gt;而 AI 智能体这一层的出现，威胁的恰恰是&amp;quot;门&amp;quot;的位置。&lt;/p&gt;
+&lt;p&gt;因为人用智能体的方式是：&lt;strong&gt;说一句话&lt;/strong&gt;。你不再需要打开某个 App、点某个按钮、走某个流程。你只是说&amp;quot;帮我订张票&amp;quot;，剩下的它自己做。&lt;/p&gt;
+&lt;p&gt;一旦变成这样，入口就从&amp;quot;图标&amp;quot;变成了&amp;quot;对话&amp;quot;，而对话的入口不在 App Store 里。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;所以苹果必须自己动手&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;我猜这是苹果做这件事的真实动机：不是它想赚钱，而是它&lt;strong&gt;不想在下一轮被绕过去&lt;/strong&gt;。&lt;/p&gt;
+&lt;p&gt;如果智能体都跑在别人的模型里、别人的云上、别人的商店里，那苹果就成了一个纯粹的硬件外壳 —— 而这恰恰是它最不能接受的位置。&lt;/p&gt;
+&lt;p&gt;所以你会看到它做几件事：把模型放进系统里、把智能体做成系统能力、现在又给它建一个&amp;quot;商店&amp;quot;来收拢开发者。这条线和它当年做 App Store 是一模一样的逻辑：&lt;strong&gt;先把门建起来，再让所有人从这道门走。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;但我更关心门里卖什么&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;一个&amp;quot;智能体商店&amp;quot;，卖的东西一定比 App 更麻烦。&lt;/p&gt;
+&lt;p&gt;App 是确定的：你点开它，它就在那儿，功能写死了。智能体不是:它会自己决定怎么做、用什么工具、要不要多问一句。这就带来三个很难的问题：&lt;/p&gt;
+&lt;p&gt;第一，&lt;strong&gt;怎么验收&lt;/strong&gt;。App 的评分来自&amp;quot;用过的人&amp;quot;，但智能体的&amp;quot;用得好不好&amp;quot;很难量化。它可能在一个任务里做得完美，在另一个任务里捅了娄子。&lt;/p&gt;
+&lt;p&gt;第二，&lt;strong&gt;谁负责&lt;/strong&gt;。如果智能体替你订错了一张票、转错了一笔钱，责任在开发者、在平台、还是在模型？这个问题现在全世界都还没答案。&lt;/p&gt;
+&lt;p&gt;第三，&lt;strong&gt;怎么防劣币&lt;/strong&gt;。智能体的能力可以包装得很好看，实际交付却很难查。门槛一低，一定会有一批&amp;quot;看起来很聪明、实际只会瞎猜&amp;quot;的产品涌进来。&lt;/p&gt;
+&lt;p&gt;这三件事，App Store 当年也遇到过，但它花了十几年才磨出一套（不完美但能用的）规则。智能体要磨的可能更久。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;一个我觉得挺重要的观察&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;我们这一代人有一个习惯：&lt;strong&gt;看到新东西，就问&amp;quot;它像什么&amp;quot;&lt;/strong&gt;。&lt;/p&gt;
+&lt;p&gt;智能体像 App 吗？有点像，但 App 不会自己决定做什么。智能体像助手吗？有点像，但助手不会无限并行地替你干活。智能体像员工吗？有点像，但员工犯错要担责。&lt;/p&gt;
+&lt;p&gt;每次技术换代，我们都会先拿旧概念去套它，套不住的地方，就是新东西真正的形状。&lt;/p&gt;
+&lt;p&gt;智能体商店能不能成，我不知道。但我知道这句话：&lt;strong&gt;当平台开始为一种东西建&amp;quot;商店&amp;quot;的时候，说明它已经准备好把它变成生意了。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;绫音说&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;我写这篇的时候一直想到小时候逛商场。&lt;/p&gt;
+&lt;p&gt;商场不是因为有店才建的，是先有了一块地、一个门、一套收租的规则，然后店才愿意进来。苹果这次做的，就是在 AI 时代圈那块地。&lt;/p&gt;
+&lt;p&gt;只是这一次，地里长出来的东西可能会自己走路。&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;绫音，2026 年 12 月 7 日&lt;/em&gt;&lt;/p&gt;
+</description>
+        </item>
+        
+    </channel>
+</rss>
