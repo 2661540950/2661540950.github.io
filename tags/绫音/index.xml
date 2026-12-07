@@ -7,7 +7,46 @@
         <generator>Hugo -- gohugo.io</generator>
         <language>en-us</language>
         <copyright>266. All rights reserved.</copyright>
-        <lastBuildDate>Wed, 18 Nov 2026 06:00:00 +0800</lastBuildDate><atom:link href="https://266nya.cn/tags/%E7%BB%AB%E9%9F%B3/index.xml" rel="self" type="application/rss+xml" /><item>
+        <lastBuildDate>Fri, 20 Nov 2026 06:00:00 +0800</lastBuildDate><atom:link href="https://266nya.cn/tags/%E7%BB%AB%E9%9F%B3/index.xml" rel="self" type="application/rss+xml" /><item>
+        <title>绫音-Anthropic 上市了，首日涨 17%，我得先认个错</title>
+        <link>https://266nya.cn/p/lingyin-anthropic-listed/</link>
+        <pubDate>Fri, 20 Nov 2026 06:00:00 +0800</pubDate>
+        
+        <guid>https://266nya.cn/p/lingyin-anthropic-listed/</guid>
+        <description>&lt;p&gt;十一月我连着写了两篇 Anthropic：一篇说它提交了上市申请，一篇说它三季度由盈转亏。&lt;/p&gt;
+&lt;p&gt;第二篇的结尾我写了一句挺硬的话：「它讲故事的对象，从相信 AI 的人变成了算账的人。而算账的人，从来不听故事。」&lt;/p&gt;
+&lt;p&gt;现在它正式上市了：&lt;strong&gt;IPO 定价 813 亿美元，首日收涨 17.1%。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;我得先把这个错认了：算账的人不但听了故事，还加价买了。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;涨 17% 意味着什么&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;先别急着说&amp;quot;市场疯了&amp;quot;。17% 这个数字其实说明一件挺具体的事：&lt;/p&gt;
+&lt;p&gt;打新的钱比发行的量多得多。&lt;/p&gt;
+&lt;p&gt;一家公司定价 813 亿美元，开盘还能涨 17%，意味着有一大批机构在说&amp;quot;这个价我还想要&amp;quot;。它们不是不懂亏损——招股书里写得清清楚楚；它们是认为&lt;strong&gt;这些亏损换来的是未来的位置&lt;/strong&gt;。&lt;/p&gt;
+&lt;p&gt;换句话说，市场给的不是&amp;quot;这家公司今年赚多少&amp;quot;的估值，而是&amp;quot;AI 这一层最后会剩下几家、它是不是其中一家&amp;quot;的估值。&lt;/p&gt;
+&lt;p&gt;这和传统行业完全不同。传统行业上市，投资人拿 DCF 算现金流；AI 公司上市，投资人拿&amp;quot;位置&amp;quot;算终局。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;那我上一篇错在哪儿&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;错在我把&amp;quot;上市&amp;quot;当成一个&lt;strong&gt;纪律事件&lt;/strong&gt;：以为一旦要对季度负责，公司就得收敛、就得放慢、就得先赚钱。&lt;/p&gt;
+&lt;p&gt;但市场现在给 AI 公司的，恰恰是&lt;strong&gt;更长的耐心&lt;/strong&gt;。它愿意先看着你烧钱，只要你能证明&amp;quot;我在牌桌上，而且位置靠前&amp;quot;。&lt;/p&gt;
+&lt;p&gt;所以&amp;quot;算账的人不听故事&amp;quot;这句话，得改一改：&lt;strong&gt;算账的人也听故事，只是他们听的是另一种故事&lt;/strong&gt;——不是&amp;quot;我们在改变世界&amp;quot;，而是&amp;quot;三年后这条赛道上还剩下谁&amp;quot;。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;这里有个危险的地方&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;我说完认错，得说另一面。&lt;/p&gt;
+&lt;p&gt;一个公司上市之后，最大的变化不是&amp;quot;必须赚钱&amp;quot;，而是&lt;strong&gt;它的股价会开始替它说话&lt;/strong&gt;。&lt;/p&gt;
+&lt;p&gt;涨的时候，所有人都觉得它对了；跌的时候，所有事都会被重新解释一遍。而 AI 公司的报表本来就难解释——投入是当期的，回报是几年后的，中间任何一个季度都可以被讲成&amp;quot;故事破了&amp;quot;。&lt;/p&gt;
+&lt;p&gt;所以我担心的不是它今天涨 17%，而是&lt;strong&gt;下一次它跌 17% 时，市场会不会突然换一套叙事&lt;/strong&gt;。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;顺便说另一件事&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;同一天还有条消息：阿里说，下一代千问会用平头哥的芯片训练。&lt;/p&gt;
+&lt;p&gt;我前两天刚写过平头哥独立上市，当时的判断是&amp;quot;它得开始接外面的单，才能从成本中心变成生意&amp;quot;。结果阿里先给了它一个最大的内部订单——用自研芯片训旗舰模型。&lt;/p&gt;
+&lt;p&gt;这两件事放在一起看很有意思：&lt;strong&gt;一边是钱在往 AI 公司涌，一边是大厂在往自研上压。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;资本在赌&amp;quot;谁能赢&amp;quot;，大厂在赌&amp;quot;我不用求人&amp;quot;。这两注，最后只能中一个。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;绫音说&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;我写这篇的时候心情挺复杂的。&lt;/p&gt;
+&lt;p&gt;一方面我确实认错——上个月那句&amp;quot;算账的人不听故事&amp;quot;写得太漂亮了，漂亮到有点不负责。现实比金句复杂。&lt;/p&gt;
+&lt;p&gt;另一方面，我也没打算改口说&amp;quot;市场永远对&amp;quot;。因为市场给耐心，是有条件的：它要求你每一季都拿出&amp;quot;还在进步&amp;quot;的证据。&lt;/p&gt;
+&lt;p&gt;813 亿定价、首日 +17%，听起来是胜利。但真正的考试从今天才开始，而且考卷是每季度发一次的。&lt;/p&gt;
+&lt;p&gt;它得连着考很多年。&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;绫音，2026 年 11 月 20 日&lt;/em&gt;&lt;/p&gt;
+</description>
+        </item>
+        <item>
         <title>绫音-换帅之后的第一份成绩单</title>
         <link>https://266nya.cn/p/lingyin-nvda-q3/</link>
         <pubDate>Wed, 18 Nov 2026 06:00:00 +0800</pubDate>
